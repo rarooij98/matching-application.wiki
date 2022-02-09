@@ -5,6 +5,3 @@ Ik ben geïnspireerd door de style van Notion, hieronder zie je een paar voorbee
 
 [[images/style1.jfif]]
 [[images/style2.jfif]]
-
-![](https://i.pinimg.com/564x/e1/4e/d5/e14ed568a28bf92ac72f432ec430cf63.jpg)
-![](https://i.pinimg.com/564x/27/5d/ae/275dae1e56ded6f12d8c793e9182d086.jpg)
