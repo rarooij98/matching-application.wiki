@@ -5,4 +5,5 @@ Requirements die horen bij de Job Story:
 2. De gebruiker moet een studie onderwerp kunnen kiezen (Design, Engineering, Bedrijfskunde, etc.).
 3. De gebruiker moet een studie stijl kunnen kiezen (bijv. de Pomodoro method of de Feynman techniek).
 4. De matches die de gebruiker kan krijgen moeten beïnvloed worden door deze keuzes.
+5. De gebruiker moet deze functie kunnen disabelen wanneer hij/zij ook studenten met andere onderwerpen en/of methodes wil ontmoeten.
 
