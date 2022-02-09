@@ -1,7 +1,6 @@
 ### Wireframes
 Deze wireframes laten zien hoe de interface er ongeveer uit zou komen te zien:
 
-...
 
 ### Look and feel
 De _look and feel_ van deze matching app is:
