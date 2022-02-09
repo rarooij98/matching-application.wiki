@@ -1,1 +1,8 @@
-lorem ipsum
+Requirements die horen bij de Job Story:
+"Wanneer ik een profiel aanmaak om een study buddy te vinden, wil ik mijn studie onderwerp en studie stijl/methode kunnen vermelden, om matches te krijgen die goed samen met mij zouden kunnen studeren."
+
+1. De gebruiker moet een profiel kunnen aanmaken.
+2. De gebruiker moet een studie onderwerp kunnen kiezen (Design, Engineering, Bedrijfskunde, etc.).
+3. De gebruiker moet een studie stijl kunnen kiezen (bijv. de Pomodoro method of de Feynman techniek).
+4. De matches die de gebruiker kan krijgen moeten beïnvloed worden door deze keuzes.
+
