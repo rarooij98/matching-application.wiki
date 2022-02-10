@@ -5,16 +5,12 @@
 * [Interface](https://github.com/rarooij98/matching-application/wiki/Interface)
 * [Design & Styling](https://github.com/rarooij98/matching-application/wiki/Design-&-Styling)
 
-### Frontend
-* Progressive enhancement
-* ...
-* ...
-
 ### Server-side
 * Templating engine
 * Database structure
 
 ### Client-side
+* Progressive enhancement
 * JavaScript concepts
 * Component
 
