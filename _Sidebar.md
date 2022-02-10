@@ -11,7 +11,7 @@
 
 ### Client-side
 * JavaScript concepts
-* Component
+* [Component](https://github.com/rarooij98/matching-application/wiki/Component)
 
 ### Meta
 * Feedback
