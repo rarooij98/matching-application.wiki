@@ -10,7 +10,6 @@
 * Database structure
 
 ### Client-side
-* Progressive enhancement
 * JavaScript concepts
 * Component
 
