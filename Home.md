@@ -1,1 +1,1 @@
-Welcome bij mijn matching-application wiki!
+Welkom bij mijn matching-application wiki!
