@@ -1,6 +1,8 @@
 Ik heb gekozen om me voor mijn feature te focussen op de Job Story:
 "Wanneer ik een profiel aanmaak om een study buddy te vinden, wil ik mijn studie onderwerp en studie stijl/methode kunnen vermelden, om matches te krijgen die goed samen met mij zouden kunnen studeren."
 
+De feature die ik ga maken gaat dus vooral om het aanmaken van het profiel waarbij via een onboarding voorkeuren worden doorgegeven.
+
 Requirements voor deze job story zijn:
 1. De gebruiker moet een profiel kunnen aanmaken.
 2. De gebruiker moet een studie onderwerp kunnen kiezen (Design, Engineering, Bedrijfskunde, etc.).
