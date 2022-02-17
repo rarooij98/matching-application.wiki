@@ -5,21 +5,13 @@
 * [Interface](https://github.com/rarooij98/matching-application/wiki/Interface)
 * [Design & Styling](https://github.com/rarooij98/matching-application/wiki/Design-&-Styling)
 
-### Configuration
-* Version Control
-* Text Editor
-* Command Line
-* Coding standards
-* Linters
-* Deployment
-
 ### Server-side
 * Templating engine
 * Database structure
 
 ### Client-side
 * JavaScript concepts
-* Component
+* [Component](https://github.com/rarooij98/matching-application/wiki/Component)
 
 ### Meta
 * Feedback
