@@ -1,0 +1,1 @@
+De templating engine die ik heb gebruikt is Handlebars.
