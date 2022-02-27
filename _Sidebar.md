@@ -5,15 +5,15 @@
 * [Interface](https://github.com/rarooij98/matching-application/wiki/Interface)
 * [Design & Styling](https://github.com/rarooij98/matching-application/wiki/Design-&-Styling)
 
-### Server-side
+### Back end
 * Templating engine
 * Database structure
 
-### Client-side
-* JavaScript concepts
+### Front end
 * [Component](https://github.com/rarooij98/matching-application/wiki/Component)
 
 ### Meta
+* [Git strategy](https://github.com/rarooij98/matching-application/wiki/Git-strategy)
 * Feedback
 * Progress
 * Resources
