@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/rarooij98/matching-application/wiki/Design-&-Styling)
 
 ### Back end
-* Templating engine
+* [Templating engine](https://github.com/rarooij98/matching-application/wiki/Templating-engine)
 * Database structure
 
 ### Front end
