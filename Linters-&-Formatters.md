@@ -4,7 +4,7 @@ Wat voor linters bestaan er allemaal?
 - Eslint (voor JS)
 - JSHint (voor JS)
 - Stylelint (voor CSS)
-- Markdownlint
+- Markdownlint (voor Markdown)
 
 Ik ben gaan Eslint en JSHint gaan vergelijken. Welke functionaliteiten hebben deze linters?
 
@@ -30,7 +30,9 @@ Ik ben op zoek gegaan naar verschillende opties:
 - Dust-Me Selectors
 - .editorconfig
 
-_Welke functionaliteiten hebben deze formatters?_
+Welke functionaliteiten hebben deze formatters?
+
+Prettier is een formatter die je code kan omzetten naar bepaalde style eisen zoals de quotes die je gebruikt (doubleQuotes / singleQuotes), hoe en hoever je inspringt op een regel (tab / space, tabWidth), en na hoeveel tekens je tekst wrapt (printWidth).
 
 Simply CSS Formatter is een extension in VS Code waarmee je je CSS kan formatten. Hiermee worden onnodige witregels, spaties en comments verwijdert waardoor de CSS korter en leesbaarder wordt. 
 (source: https://marketplace.visualstudio.com/items?itemName=williamdang.vscode-simply-css-formatter&utm_source=VSCode.pro&utm_campaign=AhmadAwais)
@@ -43,8 +45,12 @@ Dust-Me Selectors is een dev tool die ongebruikte css selectors kan vinden en de
 
 Welke formatter ga ik gebruiken?
 
-Ik ga Prettier gebruiken, omdat ..
+Ik ga Prettier gebruiken, omdat ik hier veel en duidelijke documentatie over kon vinden. Ik vind het ook handig dat ik dit met zowel de VS code extensie als in de command line kan gebruiken. Ik kan ook via de command line checken of alle files zijn geformat, of dat er nog 1 anders is gestyled dan de rest. Ten slotte heb ik in settings.json gezet dat de formatting wordt gedaan elke keer dat ik een bestand save("editor.formatOnSave": true,). Zo hoef ik er niet te vaak aan te denken en ziet mijn werk er altijd netjes uit.
 
 **Configuratie**
 
 Wat voor regels stel ik in voor mijn formatter?
+
+![](images/prettier.png)
+
+Ik vind het sowieso handig om de tekst goed leesbaar te maken door te laten wrappen na 80 tekens. En de quotes instellen komt ook goed van pas, want die gebruik ik altijd gewoon heel slordig door elkaar heen.
