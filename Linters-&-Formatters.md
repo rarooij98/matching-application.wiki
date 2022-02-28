@@ -42,6 +42,8 @@ Dust-Me Selectors is een dev tool die ongebruikte css selectors kan vinden en de
 
 Welke formatter ga ik gebruiken?
 
+Ik ga Prettier gebruiken, omdat ..
+
 **Configuratie**
 
 Wat voor regels stel ik in voor mijn formatter?
