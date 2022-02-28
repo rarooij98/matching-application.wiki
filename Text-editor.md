@@ -1,7 +1,7 @@
 **Mijn text editor**
 
 De text editor die ik gebruik is VS Code, ik ben het meest comfortabel met deze code editor omdat ik deze al langer gebruik.
-Wel vond ik het leuk om te experimenteren met nieuwe themes en settings om de workflow te verbeteren.
+Wel vond ik het leuk om te experimenteren met nieuwe themes en settings om de workflow te verbeteren, die zal ik hieronder toelichten.
 
 **1. Text Editors Themes (f.e. color themes, fonts)**
 
