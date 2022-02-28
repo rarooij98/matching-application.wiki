@@ -14,6 +14,7 @@
 
 ### Meta
 * [Git strategy](https://github.com/rarooij98/matching-application/wiki/Git-strategy)
+* [Linters & formatters(https://github.com/rarooij98/matching-application/wiki/Linters-&-Formatters)
 * Feedback
 * Progress
 * Resources
