@@ -18,7 +18,7 @@ De manier van Ejs is iets meer moeite om uit te typen maar nog steeds duidelijk 
 
 Met Pug kan dat er zo uit zien:
 
-`#{firstname} #{lastname}` <br>
+`${firstname} ${lastname}` <br>
 `{firstname: "Robin", lastname: "van Rooij"}`
 
 _wordt vervolgd_ :)
