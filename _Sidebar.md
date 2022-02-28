@@ -5,15 +5,21 @@
 * [Interface](https://github.com/rarooij98/matching-application/wiki/Interface)
 * [Design & Styling](https://github.com/rarooij98/matching-application/wiki/Design-&-Styling)
 
+### Configuration
+* [Git strategy](https://github.com/rarooij98/matching-application/wiki/Git-strategy)
+* [Text editor](https://github.com/rarooij98/matching-application/wiki/Text-editor)
+* [Linters & formatters](https://github.com/rarooij98/matching-application/wiki/Linters-&-Formatters)
+* Deployment
+
 ### Back end
-* Templating engine
+* [Templating engine](https://github.com/rarooij98/matching-application/wiki/Templating-engine)
 * Database structure
 
 ### Front end
+* Javascript concepts
 * [Component](https://github.com/rarooij98/matching-application/wiki/Component)
 
 ### Meta
-* [Git strategy](https://github.com/rarooij98/matching-application/wiki/Git-strategy)
 * Feedback
 * Progress
 * Resources
