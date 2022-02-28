@@ -18,7 +18,8 @@ Ik heb gekozen om Eslinter te gebruiken. Ik vind het handig dat je in de code ze
 **Configuratie**
 
 Wat voor regels stel ik in voor mijn linter?
-``
+
+![](images/linter.png)
 
 
 **Formatters**
