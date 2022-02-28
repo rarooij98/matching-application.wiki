@@ -9,7 +9,7 @@ Een voorbeeld van Handlebars syntax:
 `{{firstname}} {{lastname}}` <br>
 `{firstname: "Robin", lastname: "van Rooij"}`
 
-Ik vond wel de installatie van Handlebars een beetje lastig. Toen heb ik besloten om ook Ejs en Pug uit te proberen.
+Ik vond wel de installatie van Handlebars een beetje lastig, terwijl ik met Ejs binnen een paar seconden klaar was.
 
 De manier van Ejs is iets meer moeite om uit te typen maar nog steeds duidelijk genoeg:
 
