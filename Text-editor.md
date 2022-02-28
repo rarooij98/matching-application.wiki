@@ -18,4 +18,5 @@ Ik gebruikte al de extensions Beautify, Bracket Pair Colorizer en Colorize om mi
 Tijdens dit project heb ik daaraan toegevoegd: 
 * CSS Peek voor een snellere en makkelijkere workflow
 * Code Spell Checker om errors te voorkomen
+* Prettier voor mooie formatting
 * Markdownlint, ESlint & Stylelint om errors uit de code te halen
