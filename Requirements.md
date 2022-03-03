@@ -4,9 +4,9 @@ Ik heb gekozen om me voor mijn feature te focussen op de Job Story:
 De feature die ik ga maken gaat dus om **het aanmaken van een profiel waarbij voorkeuren worden doorgegeven** voor potentiele matches. 💜 
 
 Requirements voor deze job story zijn:
-1. De gebruiker moet een profiel kunnen aanmaken.
-2. De gebruiker moet een studie onderwerp kunnen kiezen (Design, Engineering, Bedrijfskunde, etc.).
-3. De gebruiker moet een studie stijl kunnen kiezen (bijv. de Pomodoro method of de Feynman techniek).
+1. De gebruiker moet een studie onderwerp kunnen kiezen (Design, Engineering, Bedrijfskunde, etc.).
+2. De gebruiker moet een studie stijl kunnen kiezen (bijv. de Pomodoro method of de Feynman techniek).
+3. De gebruiker moet een succes ofwel error bericht kunnen krijgen als feedback op de keuze.
 4. Deze voorkeuren van de gebruiker moeten opgeslagen worden zodat ze later de matches die de gebruiker kan krijgen kunnen beïnvloeden.
 5. De gebruiker moet deze keuzes kunnen negeren wanneer hij/zij ook studenten met andere onderwerpen en/of methodes wil ontmoeten.
 
