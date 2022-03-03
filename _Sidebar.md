@@ -1,5 +1,5 @@
 ### Concept 
-* [Concept](https://github.com/rarooij98/matching-application/wiki/Ideas-&-Concept)
+* [Concept](https://github.com/rarooij98/matching-application/wiki/Concept)
 * [Job Stories](https://github.com/rarooij98/matching-application/wiki/Job-Stories)
 * [Requirements](https://github.com/rarooij98/matching-application/wiki/Requirements) 
 * [Interface](https://github.com/rarooij98/matching-application/wiki/Interface)
