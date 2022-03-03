@@ -2,7 +2,7 @@
 
 Een deel van mijn git strategy is het gebruiken van branches, omdat ik branches een straight forward manier vindt van version control. Dit systeem maakt het voor mij makkelijker zichtbaar wat wel en niet bewerkt mag worden en je kan tegelijkertijd aan verschillende losse features werken. 
 
-Deze branches zal ik gebruiken: 
+De verschillende branches die je dan kan gebruiken zijn: 
 * Feature branch: verschillende functionaliteiten of pagina's hebben hun eigen branch. Wanneer ik hiermee klaar ben kan dit gemerged worden met de development branch. 
 * Develop branch: de integratietak waar alle features samenkomen. Hier wordt er nog aan het product gebouwd, de eindgebruiker/klant ziet dit niet.
 * Main branch: hier staat de code die klaar is voor gebruik. Dit is wat de gebruikers zien, dit mag niet stuk gaan. 
