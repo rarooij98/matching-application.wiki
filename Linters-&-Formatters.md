@@ -40,7 +40,7 @@ _(Dang, W. Simply CSS Formatter (2020, 20 maart). Geraadpleegd op 28 februari 20
 Dust-Me Selectors is een dev tool die ongebruikte css selectors kan vinden en deze uit je document verwijdert. Het kan je ook voor een html document vertellen welke css erop wordt toegepast. Je kan dit bijvoorbeeld aanzetten als een Firefox extension. <br>
 _(Edwards, J. Dust-Me Selectors (z.d.). Geraadpleegd op 28 februari 2022, van http://www.brothercake.com/dustmeselectors)_.
 
-.editorconfig zorgt voor een consistente coding style, bijvoorbeeld in het gebruik van tabs en spaces. Dit is handig als je met meerdere mensen werkt en misschien zelf in verschillende code editors.
+.editorconfig zorgt voor een consistente coding style, bijvoorbeeld in het gebruik van tabs en spaces. Dit is handig als je met meerdere mensen werkt en misschien zelf in verschillende code editors. <br>
 _(EditorConfig (z.d.). Geraadpleegd op 28 februari 2022, van https://editorconfig.org)_.
 
 Welke formatter ga ik gebruiken?
