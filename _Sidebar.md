@@ -13,7 +13,7 @@
 
 ### Back end
 * [Templating engine](https://github.com/rarooij98/matching-application/wiki/Templating-engine)
-* Database structure
+* [Database structure](https://github.com/rarooij98/matching-application/wiki/Database-structure)
 
 ### Front end
 * Javascript concepts
