@@ -6,7 +6,7 @@ Voor dit project heb ik de keuze gemaakt voor Heroku. Met Heroku kun je een app 
 Hoe heb ik het deployen aangepakt?
 Ik heb deze handleiding gevolgd: https://devcenter.heroku.com/articles/deploying-nodejs
 
-Ik liep tegen een error aan: (img) Dit heb ik opgelost door .. 
+Ik liep tegen een error aan: code=H10 (img) Dit heb ik opgelost door .. 
 
 Met deze link wordt de app geopend in de browser: https://sheltered-mesa-01106.herokuapp.com/
 
