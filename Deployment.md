@@ -7,6 +7,7 @@ Hoe heb ik het deployen aangepakt?
 Ik heb deze handleiding gevolgd: https://devcenter.heroku.com/articles/deploying-nodejs
 
 Ik liep tegen een error aan: code=H10 (img) Dit heb ik opgelost door .. 
+source: https://stackoverflow.com/questions/14322989/first-heroku-deploy-failed-error-code-h10
 
 Met deze link wordt de app geopend in de browser: https://sheltered-mesa-01106.herokuapp.com/
 
