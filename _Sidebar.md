@@ -3,7 +3,6 @@
 * [Job Stories](https://github.com/rarooij98/matching-application/wiki/Job-Stories)
 * [Requirements](https://github.com/rarooij98/matching-application/wiki/Requirements) 
 * [Interface](https://github.com/rarooij98/matching-application/wiki/Interface)
-* [Design & Styling](https://github.com/rarooij98/matching-application/wiki/Design-&-Styling)
 
 ### Configuration
 * [Git strategy](https://github.com/rarooij98/matching-application/wiki/Git-strategy)
