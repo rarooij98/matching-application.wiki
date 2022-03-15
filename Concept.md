@@ -1,4 +1,4 @@
-Mijn concept voor een matching app is een app waarmee studenten een study buddy kunnen vinden. Met deze app kun je matches krijgen voor potentiele study buddies op basis van je locatie en je preferences van studie onderwerp en studie methode.
+Mijn concept voor een matching app is een app waarmee studenten een study buddy kunnen vinden. Met deze app kun je matches krijgen voor potentiele study buddies op basis van je voorkeuren van studie onderwerp en studie methode.
 
 De target audience voor dit concept is studenten. Er zijn veel studenten die moeite hebben met concentratie tijdens het studeren. Volgens een studie door ResearchNED in opdracht van studentenorganisatie Interstedelijk Studenten Overleg (ISO) in 2020 heeft 1 op de 20 studenten last van mentale, sociaal-emotionele, concentratie-, motivatie- en studievoortgangproblemen. Deze problemen komen onder andere door een gebrek aan contact met andere studenten als gevolg van de corona crisis. Dertig procent van de studenten die meededen aan deze vragenlijst gaven aan dat ze zich eenzaam voelen. 
 
