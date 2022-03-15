@@ -20,9 +20,7 @@ De verschillende branches die je dan kan gebruiken zijn:
 * Develop branch: de integratietak waar alle features samenkomen. Hier wordt er nog aan het product gebouwd, de eindgebruiker/klant ziet dit niet.
 * Main branch: hier staat de code die klaar is voor gebruik. Dit is wat de gebruikers zien, dit mag niet stuk gaan. 
 
-Hiermee volg ik dit schema:
-![](images/branches.png)
-
-Omdat ik nu maar aan 1 feature werk zal ik de feature branch niet echt nodig hebben tijdens de eerste fase van dit project. Maar dat kan misschien van pas komen tijdens het team onderdeel. 
+Hoe pas ik dit toe op mijn project? <br>
+Ik heb een development branch toegevoegd zodat ik daar dingen naar kan uploaden waar ik nog aan werk. Omdat ik nu maar aan 1 feature werk zal ik de feature branch niet echt nodig hebben tijdens de eerste fase van dit project. Maar dat kan misschien van pas komen tijdens het team onderdeel. 
 
 _(Driessen, V (2010, 5 January). Geraadpleegd van https://nvie.com/posts/a-successful-git-branching-model)_
