@@ -9,7 +9,7 @@ Ik heb gebruik gemaakt van partials om op elke pagina dezelfde header en footer 
 Daarnaast heb ik de templating engine natuurlijk gebruikt voor mijn dynamische data. In mijn feature kunnen gebruikers eerst een keuze maken met een formulier, daarna kunnen ze deze data inzien op een succes en een profiel pagina. Deze keuzes zijn de dynamische data en die roep ik op uit de database deze manier: 
 
 ![code voorbeeld](images/codevb1.png)
-![code voorbeeld](images/codevb2.png)
+![code voorbeeld](images/code2.png)
 
 
 
