@@ -13,7 +13,7 @@ Hierdoor zal de documentatie leesbaarder en sneller te begrijpen zijn.
 
 **Branches**
 
-Een deel van mijn git strategy is het gebruiken van branches, omdat ik branches een straight forward manier vindt van version control. Dit systeem maakt het voor mij makkelijker zichtbaar wat wel en niet bewerkt mag worden en je kan tegelijkertijd aan verschillende losse features werken. 
+Een deel van mijn git strategy is het gebruiken van branches, omdat ik branches een straight forward manier vindt van version control. Dit systeem maakt het voor mij makkelijker zichtbaar wat wel en niet bewerkt mag worden en het is handig dat je tegelijkertijd aan verschillende losse features kan werken. 
 
 De verschillende branches die je dan kan gebruiken zijn: 
 * Feature branch: verschillende functionaliteiten of pagina's hebben hun eigen branch. Wanneer ik hiermee klaar ben kan dit gemerged worden met de development branch. 
@@ -22,5 +22,7 @@ De verschillende branches die je dan kan gebruiken zijn:
 
 Hiermee volg ik dit schema:
 ![](images/branches.png)
+
+Omdat ik nu maar aan 1 feature werk zal ik de feature branch niet echt nodig hebben tijdens de eerste fase van dit project. Maar dat kan misschien van pas komen tijdens het team onderdeel. 
 
 _(Driessen, V (2010, 5 January). Geraadpleegd van https://nvie.com/posts/a-successful-git-branching-model)_
