@@ -16,10 +16,4 @@
 * [Database structure](https://github.com/rarooij98/matching-application/wiki/Database-structure)
 
 ### Front end
-* Javascript concepts
 * [Component](https://github.com/rarooij98/matching-application/wiki/Component)
-
-### Meta
-* Feedback
-* Progress
-* Resources
