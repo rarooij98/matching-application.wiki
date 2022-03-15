@@ -8,8 +8,8 @@ Tijdens dit project zal ik de website van Ejs als reference gebruiken voor het s
 Ik heb gebruik gemaakt van partials om op elke pagina dezelfde header en footer te gebruiken zonder deze steeds opnieuw te schrijven. Dit vond ik handig voor het maken van de navigatie balk. En ik vond dat het meer overzicht geeft in je document, alles wat je niet op dat moment nodig hebt is uit het zicht.<br>
 Daarnaast heb ik de templating engine natuurlijk gebruikt voor mijn dynamische data. In mijn feature kunnen gebruikers eerst een keuze maken met een formulier, daarna kunnen ze deze data inzien op een succes en een profiel pagina. Deze keuzes zijn de dynamische data en die roep ik op uit de database deze manier: 
 
-![voorbeeld code](https://github.com/rarooij98/matching-application/tree/main/static/images/codevb1.png)
-![voorbeeld code](https://github.com/rarooij98/matching-application/tree/main/static/images/codevb2.png)
+![](https://github.com/rarooij98/matching-application/tree/main/static/images/codevb1.png)
+![](https://github.com/rarooij98/matching-application/tree/main/static/images/codevb2.png)
 
 
 
