@@ -45,7 +45,7 @@ _(EditorConfig (z.d.). Geraadpleegd op 28 februari 2022, van https://editorconfi
 
 Welke formatter ga ik gebruiken?
 
-Ik ga Prettier gebruiken, omdat ik hier veel en duidelijke documentatie over kon vinden. Ik vind het ook handig dat ik dit met zowel de VS code extensie als in de command line kan gebruiken. Ik kan ook via de command line checken of alle files zijn geformat, of dat er nog 1 anders is gestyled dan de rest. Ten slotte heb ik in settings.json gezet dat de formatting wordt gedaan elke keer dat ik een bestand save("editor.formatOnSave": true,). Zo hoef ik er niet te vaak aan te denken en ziet mijn werk er altijd netjes uit.
+Ik ga Prettier gebruiken, omdat ik hier veel en duidelijke documentatie over kon vinden. Ik vind het ook handig dat ik dit met zowel de VS code extensie als in de command line kan gebruiken. Ik kan ook via de command line checken of alle files zijn geformat, of dat er nog 1 anders is gestyled dan de rest. Ten slotte heb ik in settings.json gezet dat de formatting wordt gedaan elke keer dat ik een bestand save ( `"editor.formatOnSave": true` ). Zo hoef ik er niet te vaak aan te denken en ziet mijn werk er altijd netjes uit.
 
 **Configuratie**
 
