@@ -3,14 +3,12 @@ De interface van deze matching app lijkt op die van Tinder, je kan gebruikers na
 
 --> een pagina waarop je uit een aantal studie onderwerpen kan kiezen <br>
 --> een pagina waarop je uit een aantal studie methodes kan kiezen <br>
---> een pagina waarop je een locatie en zoek radius kan kiezen <br>
-
-Dit gebeurt nadat de gebruiker een profiel heeft gecreëerd (pagina met gebruikersnaam en wachtwoord invullen, profielfoto instellen, etc.) en voordat de gebruiker gaat zoeken naar matches.
+--> een succes/error pagina om te laten zien of het opslaan van de voorkeuren gelukt is <br>
+--> een profiel pagina vanaf waar je je voorkeuren kan updaten/deleten <br>
 
 Deze wireframes laten zien hoe de interface van deze feature er uit zou kunnen zien:
 
 <kbd>[[images/onderwerp.png]]</kbd>
 <kbd>[[images/methode.png]]</kbd>
-<kbd>[[images/plaats.png]]</kbd>
 
 
