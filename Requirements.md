@@ -3,6 +3,8 @@ Ik heb gekozen om me voor mijn feature te focussen op de Job Story:
 
 De feature die ik ga maken gaat dus om het **invoeren, inzien en wijzigen van voorkeuren voor potentiele matches**. 💜 
 
+Dit gebeurt nadat de gebruiker een profiel heeft gecreëerd (pagina met gebruikersnaam en wachtwoord invullen, profielfoto instellen, etc.) en voordat de gebruiker gaat zoeken naar matches.
+
 Requirements voor deze job story zijn:
 1. De gebruiker moet een studie onderwerp kunnen kiezen (Design, Engineering, Bedrijfskunde, etc.).
 2. De gebruiker moet een studie stijl kunnen kiezen (bijv. de Pomodoro method of de Feynman techniek).
