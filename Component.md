@@ -12,7 +12,7 @@ _Source: https://www.webfx.com/blog/web-design/progressive-enhancement/_
 Een voorbeeld van progressive enhancement in mijn project is wanneer gebruikers het formulier invullen om hun voorkeuren door te geven.
 Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons:
 
-![form met alleen html](images/html.PNG)
+![form met alleen html](images/html.PNG) ![succes pagina met alleen html](images/succes.PNG) ![profiel pagina met alleen html](images/profielhtml.PNG)
 
 Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het aanvinken van een radio button kun je nu direct op de image drukken en krijgt deze een rode rand wanneer hij geselecteerd is. De afbeeldingen hebben nu een width en height meegekregen en staan netjes naast elkaar met flexbox:
 
