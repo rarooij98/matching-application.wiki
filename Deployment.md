@@ -5,6 +5,7 @@ Voor dit project heb ik de keuze gemaakt voor Heroku. Met Heroku kun je applicat
 
 Ik heb mijn Heroku account gekoppeld aan deze Github repo. Daardoor kan ik makkelijk de main branch van deze repo pushen naar mijn Heroku app nadat ik updates heb gedaan.
 Met deze link wordt de app geopend in de browser: https://matching-app-rooijra.herokuapp.com/ <br>
+_**Tip:** Deze app is gemaakt voor mobiel en is nog niet responsive. Wanneer je de app gaat bekijken in de browser, zet de schermgrootte naar de afmetingen van de iPhoneSE (375x667)._ 
 
 Sources (geraadpleegd 7 maart 2022):
 - https://www.freecodecamp.org/news/deploy-nodejs-app-server-to-production/
