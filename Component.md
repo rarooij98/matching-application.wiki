@@ -5,7 +5,7 @@ Bij het maken van deze component heb ik gebruik gemaakt van progressive enhancem
 
 **Wat is progressive enhancement?**<br>
 Progressive enhancement zorgt ervoor dat de HTML, CSS en Javascript van elkaar gescheiden worden.
-Ten eerste wordt de HTML laag gebouwd, dit is de basis van de site. Wanneer een browser alleen de HTML kan laden moet de site op die manier bruikbaar zijn. Daarna kan er CSS worden toegevoegd om de site mooier en gebruiksvriendelijker te maken, een "enhancement" dus. Maar als de CSS niet geladen kan worden moet de site nog steeds bruikbaar zijn met alleen de HTML! Hierdoor is de site ook bruikbaar voor gebruikers die een oudere browser gebruiken. Want niet alle browsers ondersteunen alle CSS en JS functionaliteiten.
+Ten eerste wordt de HTML laag gebouwd, dit is de basis van de site. Wanneer een browser alleen de HTML kan laden moet de site op die manier bruikbaar zijn. Daarna kan er CSS worden toegevoegd om de site mooier en gebruiksvriendelijker te maken, een "enhancement" dus. Maar als de CSS niet geladen kan worden moet de site nog steeds bruikbaar zijn met alleen de HTML! Hierdoor is de site ook bruikbaar voor gebruikers die een oudere browser gebruiken. Want niet alle browsers ondersteunen alle CSS en JS functionaliteiten.<br>
 _Source: https://www.webfx.com/blog/web-design/progressive-enhancement/_
 
 **Hoe heb ik progressive enhancement toegepast in dit project?**<br>
