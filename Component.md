@@ -17,6 +17,6 @@ Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het a
 
 [img van formulier met css styling]
 
-Ten slotte heb ik Javascript toegevoegd om ... Deze extra functionaliteit voegt iets toe aan de gebruikerservaring maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
+Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
 [img/gif van formulier met JS interactie]
