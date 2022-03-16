@@ -18,7 +18,7 @@ Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het a
 
 ![form met css styling](images/)
 
-Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
+Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er een error bericht zoals: "Hee, vul iets in!". Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
 ![form met js functionaliteit](images/)
 
