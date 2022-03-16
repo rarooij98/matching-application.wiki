@@ -19,9 +19,10 @@ Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het a
 
 <kbd>![form met css styling](images/css.PNG)</kbd><kbd>![form met css styling](images/succescss.PNG)</kbd>
 
-Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt hier gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er visuele feedback en een error bericht zoals: "Hee, vul iets in!". Deze bron heeft me hierbij geholpen: https://stackoverflow.com/questions/10339073/radio-button-validation-in-javascript. Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
+Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt hier gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er een rode border om het formulier heen en krijgt de gebruiker een alert bericht. Deze bron heeft me hierbij geholpen: https://stackoverflow.com/questions/10339073/radio-button-validation-in-javascript. Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
-<kbd>![form met js functionaliteit](images/js.PNG)</kbd>
+<kbd>![form met js functionaliteit](images/red.PNG)</kbd>
+<kbd>![form met js functionaliteit](images/alert.PNG)</kbd>
 
 **API's** <br>
 Aan deze component heb ik een web API toegevoegd, namelijk de web share API. 
