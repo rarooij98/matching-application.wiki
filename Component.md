@@ -10,17 +10,17 @@ _Source: https://www.webfx.com/blog/web-design/progressive-enhancement/_
 
 **Hoe heb ik progressive enhancement toegepast in dit project?**<br>
 Een voorbeeld van progressive enhancement in mijn project is wanneer gebruikers het formulier invullen om hun voorkeuren door te geven.
-Dit formulier werkt gewoon met semantische HTML, het ziet er nog niet zo mooi uit maar de data kan ingevuld en verstuurd worden:
+Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons:
 
-[img van alleen semantisch html formulier]
+![form met alleen html](images/)
 
-Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het aanvinken van een radio button kun je direct op de image drukken en krijgt deze een rode rand wanneer hij geselecteerd is. En de opties staan nu mooi naast elkaar met flexbox:
+Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het aanvinken van een radio button kun je nu direct op de image drukken en krijgt deze een rode rand wanneer hij geselecteerd is. De afbeeldingen hebben nu een width en height meegekregen en staan netjes naast elkaar met flexbox:
 
-[img van formulier met css styling]
+![form met css styling](images/)
 
 Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
-[img/gif van formulier met JS interactie]
+![form met js functionaliteit](images/)
 
 **API's** <br>
 Aan deze component heb ik een web API toegevoegd, namelijk de web share API. Hiermee kunnen gebruikers hun vrienden uitnodigen om mee te studeren. Bijvoorbeeld met een bericht zoals: "Ik ga Spaans leren met de app Study Buddy. Ook meedoen? Klik op deze link!"<br>
