@@ -12,17 +12,16 @@ _Source: https://www.webfx.com/blog/web-design/progressive-enhancement/_
 Een voorbeeld van progressive enhancement in mijn project is wanneer gebruikers het formulier invullen om hun voorkeuren door te geven.
 Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons:
 
-<kbd>![form met alleen html](images/html.PNG)</kbd> 
-
-<kbd>![succes pagina met alleen html](images/succes.PNG)</kbd><kbd>![profiel pagina met alleen html](images/profielhtml.PNG)</kbd>
+<kbd>![form met alleen html](images/html.PNG)</kbd>
+<kbd>![succes pagina met alleen html](images/succes.PNG)</kbd>
 
 Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het aanvinken van een radio button kun je nu direct op de image drukken en krijgt deze een rode rand wanneer hij geselecteerd is. De afbeeldingen hebben nu een width en height meegekregen en staan netjes naast elkaar met flexbox:
 
-<kbd>![form met css styling](images/css.PNG)</kbd><kbd>![form met css styling](images/succescss.PNG)</kbd><kbd>![form met css styling](images/profielcss.PNG)</kbd>
+<kbd>![form met css styling](images/css.PNG)</kbd><kbd>![form met css styling](images/succescss.PNG)</kbd>
 
 Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er een error bericht zoals: "Hee, vul iets in!". Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
-![form met js functionaliteit](images/)
+<kbd>![form met js functionaliteit](images/js.PNG)</kbd>
 
 **API's** <br>
 Aan deze component heb ik een web API toegevoegd, namelijk de web share API. Hiermee kunnen gebruikers hun vrienden uitnodigen om mee te studeren. Bijvoorbeeld met een bericht zoals: "Ik ga Spaans leren met de app Study Buddy. Ook meedoen? Klik op deze link!" <br>
