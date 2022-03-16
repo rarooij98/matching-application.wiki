@@ -25,5 +25,5 @@ Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript
 
 **API's** <br>
 Aan deze component heb ik een web API toegevoegd, namelijk de web share API. 
-Na het invullen van het formulier wordt je namelijk doorgestuurd naar de profiel pagina. Hier kun je je keuzes inzien en updaten. Maar misschien wil je je keuzes ook wel delen met je vrienden. Daarom heb ik de web share API toegevoegd aan de profiel pagina. Door op een share button te drukken kunnen gebruikers hun vrienden uitnodigen om mee te studeren. Bijvoorbeeld met een bericht zoals: "Ik ga Spaans leren met de app Study Buddy. Ook meedoen? Klik op deze link!" <br>
+Na het invullen van het formulier wordt je namelijk doorgestuurd naar de profiel pagina. Hier kun je de zojuist gemaakte keuzes inzien en updaten. Maar misschien wil je je keuzes ook wel delen met je vrienden. Daarom heb ik de web share API toegevoegd aan de profiel pagina. Door op een share button te drukken kunnen gebruikers hun vrienden uitnodigen om mee te studeren. Bijvoorbeeld met een bericht zoals: "Ik ga Spaans leren met de app Study Buddy. Ook meedoen? Klik op deze link!" <br>
 _Source: https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API_
