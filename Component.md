@@ -10,7 +10,7 @@ _Source: https://www.webfx.com/blog/web-design/progressive-enhancement/_
 
 **Hoe heb ik progressive enhancement toegepast in dit project?**<br>
 Een voorbeeld van progressive enhancement in mijn project is wanneer gebruikers het formulier invullen om hun voorkeuren door te geven.
-Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons. Ik zal later Javascript gebruiken voor validation maar dit kon ik ook zonder Javascript doen door `required="required"` aan het formulier toe te voegen. Hierdoor kan de gebruiker niet zomaar doorklikken zonder een waarde in te voeren. 
+Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons:
 
 <kbd>![form met alleen html](images/html.PNG)</kbd>
 <kbd>![succes pagina met alleen html](images/succes.PNG)</kbd>
@@ -19,7 +19,7 @@ Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het a
 
 <kbd>![form met css styling](images/css.PNG)</kbd><kbd>![form met css styling](images/succescss.PNG)</kbd>
 
-Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt hier gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er visuele feedback en een error bericht zoals: "Hee, vul iets in!". Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
+Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt hier gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er visuele feedback en een error bericht zoals: "Hee, vul iets in!". Deze bron heeft me hierbij geholpen: https://stackoverflow.com/questions/10339073/radio-button-validation-in-javascript. Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
 <kbd>![form met js functionaliteit](images/js.PNG)</kbd>
 
