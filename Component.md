@@ -4,7 +4,19 @@ Aan de server-side moeten deze voorkeuren opgeslagen worden in een database. Aan
 Bij het maken van deze component heb ik gebruik gemaakt van progressive enhancement. Dit zorgt ervoor dat de pagina's voor iedereen bruikbaar zijn, of je nou Internet Explorer gebruikt of Firefox.
 
 **Wat is progressive enhancement?**<br>
-Progressive enhancement is ...
+Progressive enhancement zorgt ervoor dat de HTML, CSS en Javascript van elkaar gescheiden worden.
+Ten eerste wordt de HTML laag gebouwd, dit is de basis van de site. Wanneer een browser alleen de HTML kan laden moet de site op die manier bruikbaar zijn. Daarna kan er CSS worden toegevoegd om de site mooier en gebruiksvriendelijker te maken, een "enhancement" dus. Maar als de CSS niet geladen kan worden moet de site nog steeds bruikbaar zijn met alleen de HTML! Hierdoor is de site ook bruikbaar voor gebruikers die een oudere browser gebruiken. Want niet alle browsers ondersteunen alle CSS en JS functionaliteiten.
 
 **Hoe heb ik progressive enhancement toegepast in dit project?**<br>
-Ik heb dit gedaan door ...
+Een voorbeeld van progressive enhancement in mijn project is wanneer gebruikers het formulier invullen om hun voorkeuren door te geven.
+Dit formulier werkt gewoon met semantische HTML, het ziet er nog niet zo mooi uit maar de data kan ingevuld en verstuurd worden:
+
+[img van alleen semantisch html formulier]
+
+Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het aanvinken van een radio button kun je direct op de image drukken en krijgt deze een rode rand wanneer hij geselecteerd is. En de opties staan nu mooi naast elkaar met flexbox:
+
+[img van formulier met css styling]
+
+Ten slotte heb ik Javascript toegevoegd om ... Deze extra functionaliteit voegt iets toe aan de gebruikerservaring maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
+
+[img/gif van formulier met JS interactie]
