@@ -23,5 +23,5 @@ Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Deze extra
 ![form met js functionaliteit](images/)
 
 **API's** <br>
-Aan deze component heb ik een web API toegevoegd, namelijk de web share API. Hiermee kunnen gebruikers hun vrienden uitnodigen om mee te studeren. Bijvoorbeeld met een bericht zoals: "Ik ga Spaans leren met de app Study Buddy. Ook meedoen? Klik op deze link!"<br>
+Aan deze component heb ik een web API toegevoegd, namelijk de web share API. Hiermee kunnen gebruikers hun vrienden uitnodigen om mee te studeren. Bijvoorbeeld met een bericht zoals: "Ik ga Spaans leren met de app Study Buddy. Ook meedoen? Klik op deze link!" <br>
 _Source: https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API_
