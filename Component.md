@@ -18,7 +18,7 @@ Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de
 
 Daarna heb ik CSS toegevoegd om het formulier vorm te geven. In plaats van het aanvinken van een radio button kun je nu direct op de image drukken en krijgt deze een rode rand wanneer hij geselecteerd is. De afbeeldingen hebben nu een width en height meegekregen en staan netjes naast elkaar met flexbox:
 
-![form met css styling](images/css.PNG)
+<kbd>![form met css styling](images/css.PNG)</kbd><kbd>![form met css styling](images/succescss.PNG)</kbd><kbd>![form met css styling](images/profielcss.PNG)</kbd>
 
 Ten slotte heb ik Javascript toegevoegd voor 'form input validation'. Javascript wordt gebruikt om te checken of er iets in het formulier is ingevuld voordat deze verstuurd wordt. Als er niks is ingevuld verschijnt er een error bericht zoals: "Hee, vul iets in!". Deze extra functionaliteit voegt iets toe aan de gebruikerservaring, maar zonder dit kan het formulier nog steeds ingevuld en verstuurd worden. 
 
