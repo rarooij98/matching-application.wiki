@@ -10,7 +10,7 @@ De verschillende branches die je dan kan gebruiken zijn:
 Hoe pas ik dit toe op mijn project? <br>
 Ik heb een development branch toegevoegd zodat ik daar dingen naar kan uploaden waar ik nog aan werk. Omdat ik nu maar aan 1 feature werk zal ik de feature branch niet echt nodig hebben tijdens de eerste fase van dit project. Maar dat kan misschien van pas komen tijdens het team onderdeel. 
 
-_(Driessen, V (2010, 5 January). Geraadpleegd van https://nvie.com/posts/a-successful-git-branching-model)_
+_(Driessen, V (2010, 5 januari). Geraadpleegd van https://nvie.com/posts/a-successful-git-branching-model)_
 
 <br>
 
@@ -24,4 +24,5 @@ Bij het schrijven van commit messages zal ik de tips op [deze site](https://cbea
 - Gebruik de gebiedende wijs in de onderwerp regel (eg. "Fix bug").
 - Gebruik de body om uit te leggen wat en waarom versus hoe.
 
-Hierdoor zal de documentatie leesbaarder en sneller te begrijpen zijn.
+Hierdoor zal de documentatie leesbaarder en sneller te begrijpen zijn.<br>
+_(CBEAMS (2014, 21 augustus). How to Write a Git Commit Message. Geraadpleegd van https://cbea.ms/git-commit/)_
