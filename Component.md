@@ -10,7 +10,7 @@ _Source: https://www.webfx.com/blog/web-design/progressive-enhancement/_
 
 **Hoe heb ik progressive enhancement toegepast in dit project?**<br>
 Een voorbeeld van progressive enhancement in mijn project is wanneer gebruikers het formulier invullen om hun voorkeuren door te geven.
-Dit formulier werkt nu met alleen HTML, het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons:
+Hieronder zie je een screenshot van het formulier met alleen de HTML. Het ziet er dus nog niet zo mooi uit, de afbeeldingen zijn niet allemaal even breed en ze worden niet naast elkaar gezet met flexbox. Maar de data kan gewoon ingevuld en verstuurd worden met de radio buttons:
 
 <kbd>![form met alleen html](images/html.PNG)</kbd>
 <kbd>![succes pagina met alleen html](images/succes.PNG)</kbd>
